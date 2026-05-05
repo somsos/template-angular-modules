@@ -1,0 +1,17 @@
+<main>
+  <header>
+    <h2>Actualizar Usuario</h2>
+  </header>
+  @if (found$ | async; as user) {
+    <user-form
+      type='update'
+      btnSubmitLabel='Actualizar'
+      [user]='user'
+      (userSubmit)='onUserSubmit($event)'
+    />
+  } @else {
+    <p>Cargando ...</p>
+  }
+
+
+</main>

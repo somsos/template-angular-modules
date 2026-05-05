@@ -1,0 +1,13 @@
+form {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 1rem;
+  input {
+    margin-bottom: 1rem;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
