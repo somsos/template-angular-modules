@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { UsersService } from '../../../domain/UsersService';
 import { IUserDto } from '../../../commons/IUserDto';
 import { UserUIHelper } from '../../helpers/UserUIHelper';
@@ -10,6 +10,7 @@ import { UserDtoUtils } from '../../../commons/UserDtoUtils';
     selector: 'user-add-page',
     templateUrl: './user-add.page.html',
     styleUrl: './user-add.page.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class UserAddPage {

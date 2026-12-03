@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, DestroyRef, Inject, inject, ViewChild, ElementRef } from '@angular/core';
+import { AfterViewInit, Component, DestroyRef, Inject, inject, ViewChild, ElementRef, ChangeDetectionStrategy } from '@angular/core';
 import { UsersService } from '../../../domain/UsersService';
 import { commonsNames, ILayoutService, PageHelper } from '../../../../../0common';
 import { MatPaginator } from '@angular/material/paginator';
@@ -15,6 +15,7 @@ import { environment } from '../../../../../../environments/environment';
     selector: 'users-list-page2',
     templateUrl: './users-list.page2.html',
     styleUrl: './users-list.page2.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class UsersListPage2 implements AfterViewInit {

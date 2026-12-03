@@ -1,4 +1,4 @@
-import { Component, Inject, OnInit } from '@angular/core';
+import { Component, Inject, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import {} from '@angular/core';
 import { tap } from 'rxjs';
 import { commonsNames, ILayoutService } from '../../../../../0common';
@@ -7,6 +7,7 @@ import { commonsNames, ILayoutService } from '../../../../../0common';
     selector: 'dialog-confirmation',
     templateUrl: './dialog-confirmation.component.html',
     styleUrl: './dialog-confirmation.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class DialogConfirmationComponent implements OnInit {

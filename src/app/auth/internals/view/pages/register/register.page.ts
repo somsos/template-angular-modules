@@ -1,4 +1,4 @@
-import { Component, DestroyRef, Inject, inject, signal } from '@angular/core';
+import { Component, DestroyRef, Inject, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import AuthService from '../../../domain/AuthService';
 //import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Observable } from 'rxjs';
@@ -11,6 +11,7 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
     selector: 'page-register',
     templateUrl: './register.page.html',
     styleUrl: './register.page.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class RegisterPage {

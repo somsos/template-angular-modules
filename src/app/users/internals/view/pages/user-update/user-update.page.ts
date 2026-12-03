@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { first, tap } from 'rxjs';
 import { IUserDto } from '../../../commons/IUserDto';
@@ -9,6 +9,7 @@ import { UserUIHelper } from '../../helpers/UserUIHelper';
     selector: 'user-update-page',
     templateUrl: './user-update.page.html',
     styleUrl: './user-update.page.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class UserUpdatePage {

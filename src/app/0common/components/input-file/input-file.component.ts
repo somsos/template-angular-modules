@@ -21,7 +21,7 @@ export class InputFileComponent {
 */
 
 
-import { Component, signal, ViewChild, ElementRef, EventEmitter, Output, Input, OnInit } from '@angular/core';
+import { Component, signal, ViewChild, ElementRef, EventEmitter, Output, Input, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
 
@@ -29,6 +29,7 @@ import { MatSnackBar } from '@angular/material/snack-bar';
     selector: 'app-file-upload',
     templateUrl: './input-file.component.html',
     styleUrl: './input-file.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     imports: [MatIconModule]
 })
 export class InputFileComponent implements OnInit {

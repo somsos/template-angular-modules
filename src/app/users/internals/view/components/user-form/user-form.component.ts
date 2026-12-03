@@ -1,4 +1,4 @@
-import { Component, inject, Input, OnInit, Output, EventEmitter, ViewEncapsulation, DestroyRef } from '@angular/core';
+import { Component, inject, Input, OnInit, Output, EventEmitter, ViewEncapsulation, DestroyRef, ChangeDetectionStrategy } from '@angular/core';
 import { AbstractControl, FormBuilder, Validators } from '@angular/forms';
 import { IUserDto } from '../../../commons/IUserDto';
 import { AppError, StringUtils } from '../../../../../0common';
@@ -15,6 +15,7 @@ import { filter, startWith } from 'rxjs';
     selector: 'user-form',
     templateUrl: './user-form.component.html',
     styleUrl: './user-form.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class UserFormComponent implements OnInit {

@@ -1,4 +1,4 @@
-import { AfterViewInit, Component, DestroyRef, Inject, inject, signal } from '@angular/core';
+import { AfterViewInit, Component, DestroyRef, Inject, inject, signal, ChangeDetectionStrategy } from '@angular/core';
 import AuthService from '../../../domain/AuthService';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { filter, first, Observable, tap } from 'rxjs';
@@ -10,6 +10,7 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
     selector: 'page-login',
     templateUrl: './login.page.html',
     styleUrl: './login.page.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class LoginPage implements AfterViewInit{
