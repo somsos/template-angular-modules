@@ -18,7 +18,7 @@
     <p>Click para subir imagen</p>
     @if (imageName()) {
       <div>
-        @if (selectedFile || imagePreview) {
+        @if (selectedFile || imagePreview()) {
           <div style='display: flex; flex-direction: column;'>
             <img
               [src]="imagePreview()"
