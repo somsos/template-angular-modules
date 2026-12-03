@@ -7,9 +7,10 @@ import { HttpErrorResponse } from '@angular/common/http';
 import { UserDtoUtils } from '../../../commons/UserDtoUtils';
 
 @Component({
-  selector: 'user-add-page',
-  templateUrl: './user-add.page.html',
-  styleUrl: './user-add.page.scss'
+    selector: 'user-add-page',
+    templateUrl: './user-add.page.html',
+    styleUrl: './user-add.page.scss',
+    standalone: false
 })
 export class UserAddPage {
 

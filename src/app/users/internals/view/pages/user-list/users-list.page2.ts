@@ -12,9 +12,10 @@ import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { environment } from '../../../../../../environments/environment';
 
 @Component({
-  selector: 'users-list-page2',
-  templateUrl: './users-list.page2.html',
-  styleUrl: './users-list.page2.scss'
+    selector: 'users-list-page2',
+    templateUrl: './users-list.page2.html',
+    styleUrl: './users-list.page2.scss',
+    standalone: false
 })
 export class UsersListPage2 implements AfterViewInit {
   private readonly _srv = inject(UsersService);

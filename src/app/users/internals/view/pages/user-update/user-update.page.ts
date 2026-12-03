@@ -6,9 +6,10 @@ import { UsersService } from '../../../domain/UsersService';
 import { UserUIHelper } from '../../helpers/UserUIHelper';
 
 @Component({
-  selector: 'user-update-page',
-  templateUrl: './user-update.page.html',
-  styleUrl: './user-update.page.scss'
+    selector: 'user-update-page',
+    templateUrl: './user-update.page.html',
+    styleUrl: './user-update.page.scss',
+    standalone: false
 })
 export class UserUpdatePage {
   private readonly _activatedRoute = inject(ActivatedRoute);

@@ -4,9 +4,10 @@ import { tap } from 'rxjs';
 import { commonsNames, ILayoutService } from '../../../../../0common';
 
 @Component({
-  selector: 'dialog-confirmation',
-  templateUrl: './dialog-confirmation.component.html',
-  styleUrl: './dialog-confirmation.component.scss',
+    selector: 'dialog-confirmation',
+    templateUrl: './dialog-confirmation.component.html',
+    styleUrl: './dialog-confirmation.component.scss',
+    standalone: false
 })
 export class DialogConfirmationComponent implements OnInit {
   private _dialogRef: any;

@@ -8,9 +8,10 @@ import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 @Component({
-  selector: 'page-register',
-  templateUrl: './register.page.html',
-  styleUrl: './register.page.scss',
+    selector: 'page-register',
+    templateUrl: './register.page.html',
+    styleUrl: './register.page.scss',
+    standalone: false
 })
 export class RegisterPage {
   private _authSrv = inject(AuthService);

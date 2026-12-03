@@ -26,11 +26,10 @@ import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
 
 @Component({
-  selector: 'app-file-upload',
-  templateUrl: './input-file.component.html',
-  styleUrl: './input-file.component.scss',
-  standalone: true,
-  imports: [ MatIconModule, CommonModule ]
+    selector: 'app-file-upload',
+    templateUrl: './input-file.component.html',
+    styleUrl: './input-file.component.scss',
+    imports: [MatIconModule, CommonModule]
 })
 export class InputFileComponent implements OnInit {
   imageName = signal('');

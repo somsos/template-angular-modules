@@ -6,10 +6,11 @@ import { RequestDto, commonsNames, ILoadingService, IErrorStateService, IAuthSer
 import { MatSnackBar } from '@angular/material/snack-bar';
 
 @Component({
-  selector: 'main-layout-root',
-  changeDetection: ChangeDetectionStrategy.OnPush,
-  templateUrl: './main-layout.page.html',
-  styleUrl: './main-layout.page.scss',
+    selector: 'main-layout-root',
+    changeDetection: ChangeDetectionStrategy.OnPush,
+    templateUrl: './main-layout.page.html',
+    styleUrl: './main-layout.page.scss',
+    standalone: false
 })
 export class MainLayoutPage {
   private readonly _location = inject(Location);

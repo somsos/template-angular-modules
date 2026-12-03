@@ -11,10 +11,11 @@ import { filter, startWith } from 'rxjs';
 
 
 @Component({
-  encapsulation: ViewEncapsulation.None,
-  selector: 'user-form',
-  templateUrl: './user-form.component.html',
-  styleUrl: './user-form.component.scss'
+    encapsulation: ViewEncapsulation.None,
+    selector: 'user-form',
+    templateUrl: './user-form.component.html',
+    styleUrl: './user-form.component.scss',
+    standalone: false
 })
 export class UserFormComponent implements OnInit {
 

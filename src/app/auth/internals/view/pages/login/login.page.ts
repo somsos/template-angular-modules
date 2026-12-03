@@ -7,9 +7,10 @@ import { AuthDto, commonsNames, IAuthService } from '../../../../../0common';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 
 @Component({
-  selector: 'page-login',
-  templateUrl: './login.page.html',
-  styleUrl: './login.page.scss',
+    selector: 'page-login',
+    templateUrl: './login.page.html',
+    styleUrl: './login.page.scss',
+    standalone: false
 })
 export class LoginPage implements AfterViewInit{
   private _destroyRef = inject(DestroyRef);
