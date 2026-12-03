@@ -122,11 +122,11 @@ html, body {
 }
 
 .mat-accent.mat-mdc-slide-toggle {
-  --mat-switch-label-text-color: var(--mat-app-text-color);
+  --mat-slide-toggle-label-text-color: var(--mat-app-text-color);
 }
 
 html {
-  --mdc-filled-text-field-input-text-color: #999;
+  --mat-form-field-filled-input-text-color: #999;
 }
 
 .mat-mdc-paginator-range-label  {
