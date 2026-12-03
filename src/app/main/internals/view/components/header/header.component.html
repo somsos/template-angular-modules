@@ -1,7 +1,11 @@
 <mat-toolbar>
   <button mat-icon-button (click)="onOpenDrawerClicked()">
-    <mat-icon *ngIf='sideMenuOpened'>close</mat-icon>
-    <mat-icon *ngIf='!sideMenuOpened'>menu</mat-icon>
+    @if (sideMenuOpened) {
+      <mat-icon>close</mat-icon>
+    }
+    @if (!sideMenuOpened) {
+      <mat-icon>menu</mat-icon>
+    }
     <mat-icon></mat-icon>
   </button>
   <span>My App</span>
@@ -17,8 +21,12 @@
       <a mat-button [routerLink]="['/login']" >Login</a>
     }
     <button mat-icon-button (click)="onChangeTheme()">
-      <mat-icon *ngIf='!lightTheme'>light_mode</mat-icon>
-      <mat-icon *ngIf='lightTheme'>dark_mode</mat-icon>
+      @if (!lightTheme) {
+        <mat-icon>light_mode</mat-icon>
+      }
+      @if (lightTheme) {
+        <mat-icon>dark_mode</mat-icon>
+      }
     </button>
   </div>
 

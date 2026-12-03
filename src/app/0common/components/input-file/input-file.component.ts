@@ -20,7 +20,7 @@ export class InputFileComponent {
 }
 */
 
-import { CommonModule } from '@angular/common';
+
 import { Component, signal, ViewChild, ElementRef, EventEmitter, Output, Input, OnInit } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { MatSnackBar } from '@angular/material/snack-bar';
@@ -29,7 +29,7 @@ import { MatSnackBar } from '@angular/material/snack-bar';
     selector: 'app-file-upload',
     templateUrl: './input-file.component.html',
     styleUrl: './input-file.component.scss',
-    imports: [MatIconModule, CommonModule]
+    imports: [MatIconModule]
 })
 export class InputFileComponent implements OnInit {
   imageName = signal('');

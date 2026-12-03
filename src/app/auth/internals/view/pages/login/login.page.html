@@ -6,9 +6,11 @@
         <mat-form-field appearance="outline">
           <mat-label>Username</mat-label>
           <input matInput formControlName="username" type="text" required />
-          <mat-error *ngIf="loginForm.get('username')?.invalid && loginForm.get('username')?.touched">
-            Introduce un nombre de usuario valido
-          </mat-error>
+          @if (loginForm.get('username')?.invalid && loginForm.get('username')?.touched) {
+            <mat-error>
+              Introduce un nombre de usuario valido
+            </mat-error>
+          }
         </mat-form-field>
 
         <mat-form-field appearance="outline">
@@ -17,9 +19,11 @@
           <button mat-icon-button matSuffix type="button" (click)="togglePasswordVisibility()">
             <mat-icon>{{ hidePassword() ? 'visibility' : 'visibility_off' }}</mat-icon>
           </button>
-          <mat-error *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
-            Contraseña requerida
-          </mat-error>
+          @if (loginForm.get('password')?.invalid && loginForm.get('password')?.touched) {
+            <mat-error>
+              Contraseña requerida
+            </mat-error>
+          }
         </mat-form-field>
         <button mat-raised-button color="primary" type="submit" [disabled]="loginForm.invalid">Login</button>
       </form>
